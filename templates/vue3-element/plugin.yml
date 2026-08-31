@@ -3,16 +3,22 @@ language: typescript
 paradigm: lightweight
 fileExtension: .vue
 skeleton:
+  - template: skeleton/index.html.hbs
+    output: index.html
   - template: skeleton/package.json.hbs
     output: package.json
   - template: skeleton/vite.config.ts.hbs
     output: vite.config.ts
   - template: skeleton/tsconfig.json.hbs
     output: tsconfig.json
+  - template: skeleton/tsconfig.node.json.hbs
+    output: tsconfig.node.json
   - template: skeleton/main.ts.hbs
     output: src/main.ts
   - template: skeleton/App.vue.hbs
     output: src/App.vue
+  - template: skeleton/Home.vue.hbs
+    output: src/views/Home.vue
   - template: skeleton/router.ts.hbs
     output: src/router/index.ts
   - template: skeleton/axios.ts.hbs
